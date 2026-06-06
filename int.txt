@@ -1,0 +1,34 @@
+#include<iostream>
+#include<cstring>
+
+using namespace std;
+
+void input(char arr[5][25], const int &rsize, const int &csize);
+void print(char arr[5][25], const int &rsize, const int &csize);
+
+int main()
+{
+    char name[5][25];
+    const int rsize =5;
+    const int csize = 25;
+    cout  << "enter the name: ";
+
+    input(name , rsize , csize); 
+    print(name, rsize, csize );
+
+    return 0;
+}
+void input(char  name[5][25] , const int &rsize , const int &csize)
+{
+    for (int i = 0; i<rsize ; i++)
+    {
+        cin .getline( name[i] ,csize);
+    }
+}
+void print ( char name[5][25] , const int &rsize , const int &csize)
+{
+    for (int i = 0; i < rsize ; i++)
+    {
+        cout << name[i]; 
+    }
+}
